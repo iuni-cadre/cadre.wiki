@@ -17,7 +17,7 @@ We encourage applicants to form teams that spans across discipline and instituti
 ## Training interests
 The CADRE team is planning for training webinars that can help fellows and other interested users to learn about our data sets/tools. Topics include but not limited to data set schemas and versions, relational/graph database query and tools, data analytics programming languages (Spark, R, Python, etc.). Please name webinar topics that will interest you.
 
-### Travel Support
+## Travel Support
 Please indicate if you are interested in attending our upcoming events at [(ISSI 2019)](https://www.issi2019.org/) in Rome, Sept 2-5, 2019. Up to 2 team members can ask for travel support (flight, registration, and hotel). Participation is not a requirement for Fellowship status. You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE-ISSI-2019-workshop-and-tutorial) here.
 
 You can find out more about CADRE and related data sets at our [website](http://iuni.iu.edu/resources/cadre). For illustrative examples, you can also check out our current on-going [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories.

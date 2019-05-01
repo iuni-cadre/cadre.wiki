@@ -10,7 +10,7 @@ As a _**CADRE Fellow**_, you will
 1. Have early access to free cloud computing resources as we update and test different components of the CADRE platform
 1. Receive travel scholarships to present your work at primer venues
 
-Six full scholarships are now available for the upcoming International Conference on Scientometrics and Informetrics [(ISSI 2019)](https://www.issi2019.org/) at Sapienza University in Rome, Sept 2-5, 2019. You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+Six full scholarships are now available for the upcoming International Conference on Scientometrics and Informetrics [(ISSI 2019)](https://www.issi2019.org/) at Sapienza University in Rome, Sept 2-5, 2019. You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE-ISSI-2019-workshop-and-tutorial) here.
 
 ***
 ### Application process:

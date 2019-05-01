@@ -1,6 +1,6 @@
 ## Project name
 ## Project team and affiliations
-We encourage applicants to form teams that spans across discipline and institutional boundaries. If you plan to use WoS data, please verify your university affiliations by providing official working email address of each team member.
+We encourage applicants to form teams that span across discipline and institutional boundaries. If you plan to use WoS data, please verify your university affiliations by providing official working email address of each team member.
 ## Project abstract
 1. We will select 6 teams from the application pool on June 14th (first round), but the call will remain open and new fellows will be selected if new openings are available.
 2. The choice will be based on merit as well as its potential value to the development of CADRE platform. Considerations include community services such as doing data quality analysis and data cleaning, feasibility under current development status of CADRE, and value as test cases of different CADRE components. 

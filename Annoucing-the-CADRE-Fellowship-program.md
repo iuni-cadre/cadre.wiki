@@ -15,7 +15,7 @@ Six full scholarships are now available for the upcoming International Conferenc
 ***
 ### Application process:
 
-Applicants will need to fill out an application form at [CADRE Fellowship proposal (first round)](https://github.com/iuni-cadre/cadre/wiki/CADRE-Fellowship-proposal) by May 31th, 2019. In the proposal, please specify your research plan and data/computation needs. We encourage applicants to form teams that spans across discipline and institutional boundaries. We will announce the first round of CADRE Fellows (6 teams) on June 14th. The choice will be based on merit as well as potential value to the development of CADRE platform. The call will remain open and new fellows will be selected should new openings become available.
+Applicants will need to fill out an application form at [CADRE Fellowship proposal (first round)](https://github.com/iuni-cadre/cadre/wiki/CADRE-Fellowship-proposal) by May 31th, 2019. In the proposal, please specify your research plan and data/computation needs. We encourage applicants to form teams that span across discipline and institutional boundaries. We will announce the first round of CADRE Fellows (6 teams) on June 14th. The choice will be based on merit as well as potential value to the development of CADRE platform. The call will remain open and new fellows will be selected should new openings become available.
 
 ### Eligibility
 Any researcher team from a university (U.S. or non-U.S.) is eligible to apply for the CADRE Fellowship. However, Web of Science Data Access may only be granted to researchers affiliated with one of the 14 member institutions of BTAA. The WoS data set is a proprietary data set own by Clarivate Analytics and subject to access policies. 

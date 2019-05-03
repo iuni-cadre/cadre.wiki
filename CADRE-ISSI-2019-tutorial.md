@@ -14,24 +14,22 @@ Several months in advance of the tutorial, we will issue a call for SofS researc
 For the first time, we will launch CADRE’s free tier service to the international community at ISSI. The system will remain open during the remainder of the ISSI conference, and our scientific and technical team will provide immediate support. The individual discussion section of the tutorial will also serve as the “incubator” for new research ideas on CADRE. Identified ideas and teams will be followed beyond the ISSI conference. 
 
 ### Preliminary program 
-1:30pm - 1:35: [Yan] Rationale for CADRE and introduction of the tutorial team. 
+11:45 - 11:55: [Pentchev] Introduction of the tutorial team. Overview of the CADRE design and functionality. 
 
-1:35 - 1:45: [Pentchev] Overview of the CADRE design and functionality. 
+11:55 - 12:00: [Hutchinson] Walk through registration and set up profile: User registration and research commons. 
 
-1:45 - 1:55: [Pentchev] Walk through registration and set up profile: User registration and research commons. 
+12:00 - 12:10: [Hutchinson] Query example 1: simple query (step by step using drop down menus). 
 
-1:55 - 2:05: [Hutchinson] Query example 1: simple query (step by step using drop down menus). 
+12:10 - 12:20: [Hutchinson] Query example 2: simple query (step by step using sample code), with illustrated use of the Research Commons. 
 
-2:05 - 2:20: [Hutchinson] Query example 2: simple query (step by step using sample code), with illustrated use of the Research Commons. 
+12:20 - 12:25: [Yan] Introduce contributed projects on MAG data.
 
-2:20 - 2:25: [Yan] Introduce contributed projects on MAG data.
+12:25 - 12:35: [Microsoft] Introduce the MAG data.
 
-2:25 - 2:35: [Microsoft] Introduce the MAG data.
+12:35 - 12:45: [TBD] Contributed posters lightning talks (2) to demonstrate how more sophisticated pipelines can be used in conjunction with MAG data for research problems (2 posters). 
 
-2:35 - 2:45: [TBD] Contributed posters lightning talks (2) to demonstrate how more sophisticated pipelines can be used in conjunction with MAG data for research problems (2 posters). 
+12:45 - 13:05: [TBD] Contributed demos with MAG data on CADRE. It will use the Research commons to reproduce and demonstrate a particular use case that the audience can follow along.
 
-2:45 - 3:05: [TBD] Contributed demos with MAG data on CADRE. It will use the Research commons to reproduce and demonstrate a particular use case that the audience can follow along.
+13:05 - 13:15: [TBD] Free exploration - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
 
-3:05 - 3:15: [TBD] Free exploration - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
-
-3:15 - 3:30: [Yan] Regather and brief discussion from the tutorial. Mention KDD call for participation as featured project in the workshop, ideas for the data challenge. Follow CADRE on Twitter and Facebook.
+13:15 - 13:30: [Yan] Regather and brief discussion from the tutorial. Mention KDD call for participation as featured project in the workshop, ideas for the data challenge. Follow CADRE on Twitter and Facebook.

@@ -18,13 +18,15 @@ For the first time, we will launch CADRE’s free tier service to the internatio
 
 1:35 - 1:45: [Pentchev] Overview of the CADRE design and functionality. 
 
-1:45 - 2:00: [Pentchev] Walk through registration and set up profile: User registration and research commons. 
+1:45 - 1:55: [Pentchev] Walk through registration and set up profile: User registration and research commons. 
 
-2:00 - 2:15: [Hutchinson] Query example 1: simple query (step by step using drop down menus). 
+1:55 - 2:05: [Hutchinson] Query example 1: simple query (step by step using drop down menus). 
 
-2:15 - 2:30: [Hutchinson] Query example 2: simple query (step by step using sample code), with illustrated use of the Research Commons. 
+2:05 - 2:20: [Hutchinson] Query example 2: simple query (step by step using sample code), with illustrated use of the Research Commons. 
 
-2:30 - 2:35: [Yan] Introduce contributed projects on MAG data.
+2:20 - 2:25: [Yan] Introduce contributed projects on MAG data.
+
+2:25 - 2:35: [Microsoft] Introduce the MAG data.
 
 2:35 - 2:45: [TBD] Contributed posters lightning talks (2) to demonstrate how more sophisticated pipelines can be used in conjunction with MAG data for research problems (2 posters). 
 

@@ -28,6 +28,6 @@ The workshop will be CADRE’s formal international debut and we are eager to co
 
 15:50 - 16:05: [TBD] Presentation 3. 
 
-16:05 - 16:15: [Pentchev] Refer to the tutorial, register for a CADRE test account and how to give feedback and receive project updates.
+16:05 - 16:20: [Pentchev] Short demo from tutorial, register for a CADRE test account and how to give feedback and receive project updates.
 
-16:15 - 16:30: [Mabry] Q&A, closing summary, comments on work presented and how it fits in the big picture; briefly outline opportunities. 
+16:20 - 16:30: [Mabry] Q&A, closing summary, comments on work presented and how it fits in the big picture; briefly outline opportunities. 

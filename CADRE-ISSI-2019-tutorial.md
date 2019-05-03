@@ -32,4 +32,4 @@ For the first time, we will launch CADRE’s free tier service to the internatio
 
 13:05 - 13:15: [TBD] Free exploration - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
 
-13:15 - 13:30: [Yan] Regather and brief discussion from the tutorial. Mention KDD call for participation as featured project in the workshop, ideas for the data challenge. Follow CADRE on Twitter and Facebook.
+13:15 - 13:30: [Yan] Regather and brief discussion from the tutorial. Mention the workshop that will follow in the afternoon. Follow CADRE on Twitter and Facebook.

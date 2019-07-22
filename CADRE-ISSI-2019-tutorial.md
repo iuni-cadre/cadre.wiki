@@ -14,24 +14,27 @@ Several months in advance of the tutorial, we will issue a call for SofS researc
 For the first time, we will launch CADRE’s free tier service to the international community at ISSI. The system will remain open during the remainder of the ISSI conference, and our scientific and technical team will provide immediate support. The individual discussion section of the tutorial will also serve as the “incubator” for new research ideas on CADRE. Identified ideas and teams will be followed beyond the ISSI conference. 
 
 ### Preliminary program 
-11:45 - 11:50: [Yan] Welcome and introduction to the team. Preview of tutorial’s program.
+16:30 - 16:35: [Yan] Welcome and introduction to tutorial’s program.
 
-11:50 - 12:00: [Pentchev] The Promise of CADRE: A brief introduction of the CADRE project, need for collaborative research platforms. Overview of the CADRE design and functionality. 
+16:35 - 16:45: [Pentchev] The Promise of CADRE: A brief introduction of the CADRE project, need for collaborative research platforms. Overview of the CADRE design and functionality. 
 
-12:00 - 12:05: [Hutchinson] Walk through registration and set up profile: User registration and research commons. 
+16:45 - 16:50: [Hutchinson] Walk through registration and set up profile: User registration and research commons. 
 
-12:05 - 12:15: [Hutchinson] Query example 1: simple query (step by step using drop down menus). 
+16:50 - 17:00: [Hutchinson] Example 1: simple query on the GUI-query builder (step by step using drop down menus).
 
-12:15 - 12:25: [Hutchinson] Query example 2: simple query (step by step using sample code), with illustrated use of the Research Commons. 
+17:00 - 17:10: [Hutchinson] Example 2: simple analysis by running a package, with illustrated use of the Research Commons. The package should contain the query of example 1 + simple python plotting
 
-12:25 - 12:30: [Yan] Introduce CADRE fellowships program and contributed projects on MAG data.
+17:10 - 17:20: [Hutchinson] Example 2 in notebook. Illustrate how we can interact with the code in Example 2 in a notebook environment.
 
-12:30 - 12:40: [Microsoft] Introduce the MAG data.
+17:20 - 17:30: [Yan] Example 3 with full reproducible pipeline in notebook and containers.
+https://github.com/iuni-cadre/ReproducibilityDemo
 
-12:40 - 12:50: [TBD] Contributed posters lightning talks (2) to demonstrate how more sophisticated pipelines can be used in conjunction with MAG data for research problems (2 posters). 
+17:30 - 17:40: [Yan] Introduce CADRE fellowships program and contributed projects on MAG data.
 
-12:50 - 13:10: [TBD] Contributed demos with MAG data on CADRE. It will use the Research commons to reproduce and demonstrate a particular use case that the audience can follow along.
+17:40 - 17:55: [Bu] Contributed demos with MAG data on CADRE. It will use the notebook environment for a salable python analysis. Explain research background and technical challenges. 
 
-13:10 - 13:20: [TBD] Free exploration and Q&A - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
+17:55 - 18:10: [Silva] Our solution and demo it on the CADRE platform. 
 
-13:20 - 13:30: [Yan] Regather and brief discussion from the tutorial. Mention the workshop that will follow in the afternoon. Follow CADRE on Twitter and Facebook.
+18:10 - 18:20: [Pentchev] Free exploration and Q&A - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
+
+18:20 - 18:30: [Yan] Regather and brief discussion from the tutorial. Mention the workshop that will follow in the afternoon. Follow CADRE on Twitter and Facebook.

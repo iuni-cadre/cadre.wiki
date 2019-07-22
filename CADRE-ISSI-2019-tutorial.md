@@ -37,4 +37,4 @@ https://github.com/iuni-cadre/ReproducibilityDemo
 
 18:10 - 18:25: [Pentchev] Free exploration and Q&A - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
 
-18:25 - 18:30: [Yan] Regather and conclude the tutorial. Follow CADRE and Fellow projects on Twitter and Facebook.
+18:25 - 18:30: [Yan] Regather and conclude the tutorial. Follow CADRE and Fellow projects on Github, Twitter and Facebook.

@@ -33,8 +33,8 @@ https://github.com/iuni-cadre/ReproducibilityDemo
 
 17:40 - 17:55: [Bu] Contributed demos with MAG data on CADRE. It will use the notebook environment for a salable python analysis. Explain research background and technical challenges. 
 
-17:55 - 18:10: [Silva] Our solution and demo it on the CADRE platform. 
+17:55 - 18:10: [Silva] Our solution and demo it on the CADRE platform. Use a reproducible pipeline that audience can follow. 
 
-18:10 - 18:20: [Pentchev] Free exploration and Q&A - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
+18:10 - 18:25: [Pentchev] Free exploration and Q&A - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
 
-18:20 - 18:30: [Yan] Regather and brief discussion from the tutorial. Mention the workshop that will follow in the afternoon. Follow CADRE on Twitter and Facebook.
+18:25 - 18:30: [Yan] Regather and conclude the tutorial. Follow CADRE and Fellow projects on Twitter and Facebook.

@@ -18,16 +18,16 @@ The workshop will be CADRE’s formal international debut and we are eager to co
 
 14:10 - 14:20 [Pentchev] The Promise of CADRE: A brief introduction of the CADRE project, need for collaborative research platforms
 
-14:20 - 14:40: [Keynote] How big data has changed science of science research. Vision for platforms like CADRE.
+14:20 - 14:45: [Keynote] How big data has changed science of science research. Vision for platforms like CADRE.
 
-14:40 - 14:50: [Yan] Describe the CADRE fellowship program. Introduce contributed projects teams.
+14:45 - 14:55: [Yan] Describe the CADRE fellowship program. Introduce contributed projects teams.
 
-14:50 - 15:05: [Park (UMN)] Presentation 1. 
+14:55 - 15:10: [Park (UMN)] Presentation 1. 
 
-15:05 - 15:20: [Min (NJU/IU)] Presentation 2. 
+15:10 - 15:25: [Min (NJU/IU)] Presentation 2. 
 
-15:50 - 16:05: [Hansen (MSU)] Presentation 3. 
+15:25 - 16:40: [Hansen (MSU)] Presentation 3. 
 
-16:05 - 16:20: [Pentchev] Short demo from tutorial, register for a CADRE test account and how to give feedback and receive project updates.
+15:40 - 15:50: [Pentchev] Short demo from tutorial, register for a CADRE test account and how to give feedback and receive project updates.
 
-16:20 - 16:30: [Mabry] Q&A, closing summary, comments on work presented and how it fits in the big picture; briefly outline opportunities. 
+15:50 - 16:00: [Mabry] Q&A, closing summary, comments on work presented and how it fits in the big picture; briefly outline opportunities. 

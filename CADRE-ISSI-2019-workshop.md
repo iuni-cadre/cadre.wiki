@@ -14,19 +14,19 @@ The workshop will be CADRE’s formal international debut and we are eager to co
 
 ### Preliminary program 
 
-14:30 - 14:40: [Mabry] Welcome and introduction to the team: Review of tutorial and preview of workshop’s program.
+14:00 - 14:10: [Mabry] Welcome and introduction to the team: Review of tutorial and preview of workshop’s program.
 
-14:40 - 14:50 [Mabry] The Promise of CADRE: A brief introduction of the CADRE project, need for collaborative research platforms
+14:10 - 14:20 [Pentchev] The Promise of CADRE: A brief introduction of the CADRE project, need for collaborative research platforms
 
-14:50 - 15:10: [Keynote] How big data has changed science of science research. Vision for platforms like CADRE.
+14:20 - 14:40: [Keynote] How big data has changed science of science research. Vision for platforms like CADRE.
 
-15:10 - 15:20: [Yan] Describe the CADRE fellowship program. Introduce contributed projects teams.
+14:40 - 14:50: [Yan] Describe the CADRE fellowship program. Introduce contributed projects teams.
 
-15:20 - 15:35: [TBD] Presentation 1. 
+14:50 - 15:05: [Park (UMN)] Presentation 1. 
 
-15:35 - 15:50: [TBD] Presentation 2. 
+15:05 - 15:20: [Min (NJU/IU)] Presentation 2. 
 
-15:50 - 16:05: [TBD] Presentation 3. 
+15:50 - 16:05: [Hansen (MSU)] Presentation 3. 
 
 16:05 - 16:20: [Pentchev] Short demo from tutorial, register for a CADRE test account and how to give feedback and receive project updates.
 

@@ -31,7 +31,7 @@ https://github.com/iuni-cadre/ReproducibilityDemo
 
 17:30 - 17:40: [Silva] Introduce CADRE fellowships program and contributed projects on MAG data.
 
-17:40 - 17:55: [Bu] Contributed demos with MAG data on CADRE. It will use the notebook environment for a salable python analysis. Explain research background and technical challenges. 
+17:40 - 17:55: [Bu] Contributed demos with MAG data on CADRE. It will use a notebook environment on IUNI1. Explain research background and technical challenges. 
 
 17:55 - 18:10: [Yan] Our solution and demo it on IUNI1 with a Spark cluster (Karst). Demo with GUI interface to illustrate the Ovenmaster design.
 

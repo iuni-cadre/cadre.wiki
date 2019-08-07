@@ -26,13 +26,13 @@ For the first time, we will launch CADRE’s free tier service to the internatio
 
 17:10 - 17:20: [Hutchinson] Example 2 in notebook. Illustrate how we can interact with the code in Example 2 in a notebook environment.
 
-17:30 - 17:40: [Silva] Introduce CADRE fellowships program and contributed projects on MAG data.
+17:20 - 17:30: [Silva] Introduce CADRE fellowships program and contributed projects on MAG data.
 
-17:40 - 17:55: [Bu] Contributed demos with MAG data on CADRE. It will use a notebook environment on CADRE. Explain research background and technical challenges. 
+17:30 - 17:45: [Bu] Contributed demos with MAG data on CADRE. It will use a notebook environment on CADRE. Explain research background and technical challenges. 
 
-17:55 - 18:10: [Yan] Our solution and demo it in the notebook environment (databricks backend). Optional demo with GUI interface to illustrate the Ovenmaster design.
+17:45 - 18:00: [Yan] Our solution and demo it in the notebook environment (databricks backend). Optional demo with GUI interface to illustrate the Ovenmaster design.
 
-17:20 - 17:30: [Yan] Example 3 with full reproducible pipeline in the notebook environment.
+18:00 - 18:10: [Yan] Example 3 with full reproducible pipeline in the notebook environment.
 https://github.com/iuni-cadre/ReproducibilityDemo
 
 18:10 - 18:25: [Pentchev] Free exploration and Q&A - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.

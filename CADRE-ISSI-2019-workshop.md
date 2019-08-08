@@ -28,7 +28,7 @@ The workshop will be CADRE’s formal international debut and we are eager to co
 
 15:15 - 15:30: [Min (NJU/IU)] Presentation 2. 
 
-15:30 - 15:45: [Hansen (MSU)] Presentation 3. 
+15:30 - 15:45: [Hansen (Umich)] Presentation 3. 
 
 15:45 - 15:52: [Pentchev] Shout out for the tutorial, register for a CADRE test account and how to give feedback and receive project updates.
 

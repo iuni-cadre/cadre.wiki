@@ -34,7 +34,7 @@ For the first time, we will launch CADRE’s free tier service to the internatio
 
 17:45 - 18:00: [Bu] Contributed demos with MAG data on CADRE. It will use a notebook environment on CADRE. Explain research background and technical challenges. 
 
-18:00 - 18:10: [Yan] Our solution: Demo4 in the notebook environment (databricks backend). 
+18:00 - 18:10: [Yan] Our solution: Demo 4 in the notebook environment (databricks backend). 
 
 18:10 - 18:15: [Yan] Demo 5 with full reproducible pipeline in the notebook environment.
 https://github.com/iuni-cadre/ReproducibilityDemo

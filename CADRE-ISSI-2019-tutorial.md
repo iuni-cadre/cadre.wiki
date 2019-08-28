@@ -39,6 +39,6 @@ For the first time, we will launch CADRE’s free tier service to the internatio
 18:10 - 18:15: [Yan] Demo 5 with full reproducible pipeline in the notebook environment.
 https://github.com/iuni-cadre/ReproducibilityDemo
 
-18:15 - 18:25: [Pentchev] Free exploration and Q&A 1 - explore CADRE features with drop down menus and notebooks, or individual discussions with the team or CADRE Fellows.
+18:15 - 18:25: [Pentchev] Free exploration and Q&A 2 - explore CADRE features with drop down menus and notebooks, or individual discussions with the team or CADRE Fellows.
 
 18:25 - 18:30: [Yan] Regather and conclude the tutorial. Follow CADRE and Fellow events on GitHub and Twitter.
